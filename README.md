@@ -337,3 +337,5 @@ Coati is free and open source. If it's useful to you, you can support developmen
 ## License
 
 MIT
+
+<!-- factory smoke test -->
